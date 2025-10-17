@@ -1,0 +1,32 @@
+<mat-card>
+  <mat-card-header>
+    <mat-card-title>Instructions for Quiz <strong>{{quiz.title}}</strong></mat-card-title>
+    
+  </mat-card-header>
+  <mat-card-content>
+    <p>Here are the instructions for the quiz:</p>
+    <ul>
+      <li>Read each question carefully.</li>
+      <li>Choose the best answer from the options provided.</li>
+      <li>You can skip questions and come back to them later.</li>
+      <li>Good luck!</li>
+    </ul>
+    <div class="quiz-details">
+      <p><strong>Description:</strong> {{quiz.description}}</p>
+      <p><strong>Number of Questions:</strong> {{quiz.numberofQuestions}}</p>
+      <p><strong>Maximum Marks:</strong> {{quiz.maxMarks}}</p>
+      <p><strong>Duration:</strong> {{quiz.numberofQuestions * 2}} minutes</p>
+    </div>
+    <strong>Note:</strong>
+    <ul>
+      <li>You can skip questions and come back to them later.</li>
+      <li>You can only attempt the quiz once.</li>
+      <li>You can not change the quiz once you start it.</li>
+      <li>You can not exit the quiz once you start it.</li>
+    </ul>
+    <strong>Attempt the quiz within the time limit.</strong>
+  </mat-card-content>
+</mat-card>
+<div style="text-align: center; margin-top: 16px;">
+  <button mat-raised-button color="primary"  (click)="startQuiz()">Start Quiz</button>
+</div>  

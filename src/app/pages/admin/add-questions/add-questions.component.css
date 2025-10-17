@@ -1,0 +1,14 @@
+
+.container{
+  gap: 20px;
+  width: 100%;
+}
+.w100{
+  width:100%
+}
+.w25{
+  gap: 25px;
+}
+mat-card-content {
+  gap: 8px; /* This will add 8px of space between the buttons */
+}

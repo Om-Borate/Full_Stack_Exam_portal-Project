@@ -1,0 +1,15 @@
+.w100{
+  width:100%
+}
+.w50{
+  width:30%
+}
+.w25{
+  width:30%
+} 
+.button-spacing {
+  margin-left: 8px; /* Adjust as needed */
+}
+mat-card-actions {
+  gap: 8px; /* This will add 8px of space between the buttons */
+}

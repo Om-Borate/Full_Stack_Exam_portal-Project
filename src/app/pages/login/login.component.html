@@ -1,0 +1,21 @@
+<div class="center-container">
+	<mat-card class="login-card">
+		<mat-card-header>
+			<mat-card-title>Login</mat-card-title>
+		</mat-card-header>
+		<mat-card-content>
+			<form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+				<mat-form-field appearance="outline" class="full-width">
+					<mat-label>Email</mat-label>
+					<input	name="email" matInput formControlName="email" required type="email">
+				</mat-form-field>
+				<mat-form-field appearance="outline" class="full-width">
+					<mat-label>Password</mat-label>
+					<input name="password" matInput formControlName="password" required type="password">
+				</mat-form-field>
+				<button mat-raised-button color="primary" type="submit" class="full-width">Login</button>
+			</form>
+      <a routerLink="/signup" class="signup-link">Don't have an account? Sign Up</a>
+		</mat-card-content>
+	</mat-card>
+</div>

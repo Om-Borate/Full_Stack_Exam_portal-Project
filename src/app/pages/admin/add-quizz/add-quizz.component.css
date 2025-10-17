@@ -1,0 +1,15 @@
+.container{
+  display: grid;
+  gap: 20px;
+  width: 100%;
+}
+.example-header-image {
+  background-image: url('/assets/ideas.png');
+  background-size: cover;
+}
+mat-card-actions {
+  gap: 8px; /* This will add 8px of space between the buttons */
+}
+.button-spacing {
+  margin-left: 8px; /* Adjust as needed */
+}

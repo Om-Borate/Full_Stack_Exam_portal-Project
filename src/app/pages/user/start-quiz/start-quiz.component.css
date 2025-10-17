@@ -1,0 +1,158 @@
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+.spinner-card {
+  position: fixed;
+  top: 50px;
+  right: 20px;
+  width: 100px;
+  height: 100px;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+  flex-direction: column;
+  gap: 5px;
+}
+
+.timer-display {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2c3e50;
+  text-align: center;
+  line-height: 1;
+  margin-top: -10px;
+}
+
+.quiz-start-card {
+  margin-bottom: 25px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.quiz-start-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.quiz-start-card h3 {
+  color: #667eea;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.quiz-start-card p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.options-container {
+  margin-top: 20px;
+}
+
+.option-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  padding: 15px;
+  background: #f8f9fa;
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.option-row:hover {
+  background: #e3f2fd;
+  border-color: #667eea;
+  transform: translateX(5px);
+}
+
+.option-row input[type="radio"] {
+  margin-right: 15px;
+  transform: scale(1.2);
+  accent-color: #667eea;
+}
+
+.option-row label {
+  font-size: 16px;
+  color: #2c3e50;
+  cursor: pointer;
+  flex: 1;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.option-row input[type="radio"]:checked + label {
+  color: #667eea;
+  font-weight: 600;
+}
+
+.option-row:has(input[type="radio"]:checked) {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border-color: #667eea;
+  transform: translateX(10px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.option-row:has(input[type="radio"]:checked) label {
+  color: white;
+}
+
+mat-divider {
+  margin: 20px 0;
+  border-color: #e9ecef;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+  
+  .quiz-start-card h3 {
+    font-size: 20px;
+  }
+  
+  .quiz-start-card p {
+    font-size: 16px;
+  }
+  
+  .option-row {
+    padding: 12px;
+  }
+  
+  .option-row label {
+    font-size: 14px;
+  }
+}
+.submit-button {
+  margin: 30px auto;
+  display: block;
+  padding: 15px 40px;
+  font-size: 18px;
+}
+
+.submit-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}

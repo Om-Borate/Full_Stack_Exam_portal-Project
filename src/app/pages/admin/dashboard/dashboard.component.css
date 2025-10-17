@@ -1,0 +1,16 @@
+/* Simple two-column layout so child routes are visible */
+.dashboard-layout {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+}
+
+.sidebar {
+  flex: 0 0 260px;
+}
+
+.content {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+

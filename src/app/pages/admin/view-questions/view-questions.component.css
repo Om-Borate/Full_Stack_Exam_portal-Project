@@ -1,0 +1,23 @@
+mat-card{
+  gap: 8px;
+  margin-bottom: 24px;
+  min-height: 40px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.button-spacing {
+  margin-left: 8px;
+}
+
+.options-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+.option-item {
+  color: blue;
+  min-width: 120px;
+}

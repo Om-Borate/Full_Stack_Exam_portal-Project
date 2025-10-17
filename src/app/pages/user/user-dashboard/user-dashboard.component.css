@@ -1,0 +1,32 @@
+.dashboard-layout {
+  display: flex;
+}
+.sidebar {
+  width: 240px;
+  min-width: 200px;
+}
+.content {
+  flex: 1;
+  padding: 24px;
+}
+.sidebar-container {
+  width: 250px;
+  padding: 16px;
+  background: #e3f2fd;
+  height: 100vh;
+}
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s, color 0.3s;
+}
+.sidebar-item:hover {
+  background: #bbdefb;
+  color: #0d47a1;
+}

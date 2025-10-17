@@ -1,0 +1,38 @@
+<div class="container">
+  <mat-card>
+    <h1>Update Quizz</h1>
+    <form *ngIf="quizz" [formGroup]="quizzForm" (ngSubmit)="updateData()">
+      <mat-form-field class="w100" appearance="outline" ><!--w = width-->
+        <mat-label>Title</mat-label>
+  <input type="text" name="title" matInput required  placeholder="Enter Title"  
+  formControlName="title">
+      </mat-form-field>
+      <mat-form-field class="w100" appearance="outline" ><!--w = is not width just class name-->
+        <mat-label>Description</mat-label>
+  <textarea type="text" name="description" matInput required placeholder="Enter description" row="15"  formControlName="description"></textarea>
+      </mat-form-field>
+      <mat-form-field class="w25" appearance="outline" ><!--w = width-->
+        <mat-label>Max Marks</mat-label>
+  <input type="text" name="maxMarks" matInput required placeholder="Enter Max Marks"  formControlName="maxMarks">
+      </mat-form-field>
+
+      <!-- Number of Questions Input Field -->
+      <mat-form-field class="w25" appearance="outline">
+        <mat-label>Number of Questions</mat-label>
+  <input type="text" name="numberofQuestions" matInput required placeholder="Enter Number of Questions" formControlName="numberofQuestions">
+      </mat-form-field>
+
+      <mat-form-field class="w25" appearance="outline">
+        <mat-label>Select Category</mat-label>
+        <mat-select formControlName="category">
+          <mat-option *ngFor="let cat of categories" [value]="cat.cid">{{ cat.title }}</mat-option>
+        </mat-select>
+      </mat-form-field>
+      <p><mat-slide-toggle [checked]="true" formControlName="active">Publish me!</mat-slide-toggle></p>
+    </form>
+  </mat-card>
+</div>
+
+<div style="text-align: center;">
+  <button mat-raised-button color="accent" routerLink="/admin" type="submit" (click)="updateData()">Update Quizz</button>
+ </div>

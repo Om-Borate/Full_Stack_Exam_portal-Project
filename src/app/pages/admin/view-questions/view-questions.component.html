@@ -1,0 +1,28 @@
+ <mat-card-title>Questions of {{title}}</mat-card-title>
+   <mat-card-subtitle>This Quizz will help you to prepare for the exam</mat-card-subtitle>
+   <div style="text-align: center;">
+    <button mat-raised-button color="accent" routerLink="/admin/add-question/{{qId}}">Add Question</button>
+ </div>
+<div class="container">
+  <mat-card class="mt15" *ngFor="let q of questions; let i = index">
+    <mat-card-header>
+       <div mat-card-avatar class="example-header-image"></div>
+      </mat-card-header>
+      <mat-card-actions>
+      <mat-card-content>
+        <p>Q{{i + 1}})  {{q.content}}</p>
+        <div class="options-flex">
+          <span class="option-item">1. {{q.option1}}</span>
+          <span class="option-item">2. {{q.option2}}</span>
+          <span class="option-item">3. {{q.option3}}</span>
+          <span class="option-item">4. {{q.option4}}</span>
+        </div>
+        <p style="color:green"><strong>Answer: {{q.answer}}</strong></p>
+        <div style="display: flex; gap: 12px; margin-top: 12px; justify-content: flex-end;">
+          <!-- <button mat-raised-button color="primary" routerLink="/admin/update-question/{{q.quesId}}">Update Question</button> -->
+          <button mat-raised-button color="warn" (click)="deleteQuestion(q.quesId)"> Delete Question</button>
+        </div>
+      </mat-card-content>
+      </mat-card-actions>
+  </mat-card>
+</div>

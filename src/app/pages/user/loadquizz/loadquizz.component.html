@@ -1,0 +1,37 @@
+<div class="container">
+  <mat-card class="quiz-card" *ngFor="let q of quizz; let i = index">
+    <mat-card-header>
+      <div mat-card-avatar class="quiz-avatar" >
+        <mat-icon style="font-size: 32px; color: #3f51b5;">quiz</mat-icon>
+      </div>
+      <mat-card-title class="quiz-title">Quiz {{i + 1}}: {{q.title}}</mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+      <div style="margin-bottom: 8px;">
+        <div class="quiz-info-row">
+          <span class="quiz-info-item">
+            <mat-icon>help_outline</mat-icon>
+            {{q.numberOfQuestions}} Questions
+          </span>
+          <span class="quiz-info-item">
+            <mat-icon>star</mat-icon>
+            {{q.maxMarks}} Marks
+          </span>
+          <span class="quiz-info-item">
+            <mat-icon>timer</mat-icon>
+            {{q.duration}} min
+          </span>
+        </div>
+      </div>
+      <div class="quiz-action-row">
+        <button mat-raised-button color="accent" routerLink="/user/instructions/{{q.qid}}" value="{{q.qid}}">Start Quiz</button>
+      </div>
+    </mat-card-content>
+  </mat-card>
+</div>
+<div *ngIf="quizz.length === 0" class="no-quizzes-message">
+  <mat-card>
+    <mat-card-content>
+      <p>No quizzes available in this category.</p>
+    </mat-card-content>
+  </mat-card>

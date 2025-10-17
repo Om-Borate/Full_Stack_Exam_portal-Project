@@ -1,0 +1,15 @@
+<mat-toolbar color="accent">
+  <button mat-button routerLink="/">
+    <mat-icon>menu_book</mat-icon>
+  </button>
+  <span>Exam Portal</span>
+  <span class="example-spacer"></span>
+
+  <button *ngIf="!isLoggedIn" mat-button routerLink="/login">Login</button>
+  <button *ngIf="!isLoggedIn" mat-button routerLink="/signup">Register</button>
+
+  <button *ngIf="isLoggedIn" mat-button (click)="logout()" routerLink="/login">Logout</button>
+  <button *ngIf="isLoggedIn && user" mat-button style="gap: 8px;">
+    Hi {{user?.userName}}
+  </button>
+</mat-toolbar>

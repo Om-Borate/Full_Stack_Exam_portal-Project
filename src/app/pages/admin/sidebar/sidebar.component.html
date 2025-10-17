@@ -1,0 +1,37 @@
+<div class="sidebar-container">
+  <mat-card>
+    <mat-card-header>
+      <mat-card-title><mat-icon>dashboard</mat-icon>Dashboard</mat-card-title>
+    </mat-card-header>
+       <mat-nav-list>
+         <button mat-button routerLink="/admin/welcome" routerLinkActive="active-link">
+      <mat-icon>home</mat-icon>Home
+      </button>
+      <br><br>
+          <button mat-button routerLink="/admin/profile" routerLinkActive="active-link">
+      <mat-icon>person</mat-icon>Profile
+      </button>
+      <br><br>
+      <button mat-button routerLink="/admin/view-categories" routerLinkActive="active-link">
+        <mat-icon>list</mat-icon>Categories
+        </button>
+        <br><br>
+        <button mat-button routerLink="/admin/add-category" routerLinkActive="active-link">
+          <mat-icon>add_circle_outline</mat-icon>Add Category
+          </button>
+          <br><br>
+          <button mat-button routerLink="/admin/add-quizz" routerLinkActive="active-link">
+            <mat-icon>book</mat-icon>Quizzes
+            </button>
+            <br><br>
+            <button mat-button routerLink="/admin/view-quizz" routerLinkActive="active-link">
+              <mat-icon>add</mat-icon>Add Quizzes
+              </button>
+              <br><br>
+              <button mat-button routerLink="/login" (click)="loginService.logout()"routerLinkActive="active-link">
+                 <!--  -->
+                <mat-icon>logout</mat-icon>logout
+                </button>
+    
+      </mat-nav-list>
+    </mat-card>

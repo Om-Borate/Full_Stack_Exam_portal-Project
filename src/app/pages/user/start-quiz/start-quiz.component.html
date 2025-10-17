@@ -1,0 +1,47 @@
+<mat-card class="spinner-card">
+  <div class="timer-display">{{getFormattedTime()}}</div>
+  <mat-spinner mode="determinate" color="accent" [value]="getTimerProgress()"></mat-spinner>
+</mat-card>
+<div class="container" *ngIf="quiz">
+  <mat-card class="quiz-start-card" *ngFor="let question of quiz; let i = index">
+    <mat-card-content>
+      <h3>Question {{i + 1}}</h3>
+      <p>{{question.content}}</p>
+      <mat-divider></mat-divider>
+      
+      <div class="options-container">
+        <div class="option-row">
+          <input type="radio" [name]="'question' + i" [value]="question.option1" [id]="'q' + i + '_opt1'"
+          [(ngModel)]="question.givenAnswer">
+          <label [for]="'q' + i + '_opt1'">{{question.option1}}</label>
+        </div>
+        
+        <div class="option-row">
+          <input type="radio" [name]="'question' + i" [value]="question.option2" [id]="'q' + i + '_opt2'" [(ngModel)]="question.givenAnswer">
+          <label [for]="'q' + i + '_opt2'">{{question.option2}}</label>
+        </div>
+        
+        <div class="option-row">
+          <input type="radio" [name]="'question' + i" [value]="question.option3" [id]="'q' + i + '_opt3'" [(ngModel)]="question.givenAnswer">
+          <label [for]="'q' + i + '_opt3'">{{question.option3}}</label>
+        </div>
+        
+        <div class="option-row">
+          <input type="radio" [name]="'question' + i" [value]="question.option4" [id]="'q' + i + '_opt4'" [(ngModel)]="question.givenAnswer">
+          <label [for]="'q' + i + '_opt4'">{{question.option4}}</label>
+        </div>
+      </div>
+      <mat-divider></mat-divider>
+      
+    </mat-card-content>
+  </mat-card>
+</div>
+<button mat-raised-button color="accent" class="submit-button" (click)="submitQuiz()">Submit</button>
+
+<div class="container" *ngIf="!quiz">
+  <mat-card>
+    <mat-card-content>
+      <p>Loading quiz details...</p>
+    </mat-card-content>
+  </mat-card>
+</div>

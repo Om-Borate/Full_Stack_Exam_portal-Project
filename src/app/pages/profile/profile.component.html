@@ -1,0 +1,36 @@
+<div class="profile-container" *ngIf="isLoggedIn && user; else noUser">
+  <!-- {{user | json}} -->
+  <mat-card class="profile-card">
+    <mat-card-header>
+      <mat-card-title>Profile</mat-card-title>
+      <mat-card-subtitle>Welcome {{user?.userName}}</mat-card-subtitle>
+      <img src="assets/blue-profile-icon-free-png.webp" alt="Profile Picture" class="profile-picture"
+           style="max-width: 100px; max-height: 100px; margin-left: 200px;">
+    </mat-card-header>
+
+    <mat-card-content>
+      <mat-list>
+        <mat-list-item><strong>ID: </strong> {{user?.id}}</mat-list-item>
+        <mat-list-item><strong>Email: </strong> {{ user?.email}}</mat-list-item>
+        <mat-list-item><strong>Username: </strong> {{ user?.userName}}</mat-list-item>
+        <mat-list-item><strong>Role: </strong> {{ user?.authorities?.[0]?.authority }}</mat-list-item>
+      </mat-list>
+    </mat-card-content>
+
+    <mat-card-actions>
+      <button mat-raised-button color="accent">Update Profile</button>
+    </mat-card-actions>
+  </mat-card>
+</div>
+
+<ng-template #noUser>
+    {{user | json}}
+  <mat-card class="profile-card">
+    <mat-card-header>
+      <mat-card-title>Profile</mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+      <p>User not loaded. Please log in.</p>
+    </mat-card-content>
+  </mat-card>
+</ng-template>

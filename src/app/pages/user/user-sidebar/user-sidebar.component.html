@@ -1,0 +1,14 @@
+<div class="sidebar-container">
+  <mat-card>
+    <mat-card-header>
+      <mat-card-title><mat-icon>dashboard</mat-icon>All Listed Quizzes!!</mat-card-title>
+    </mat-card-header>
+       <mat-nav-list>
+        <div *ngFor="let c of categories" style="margin-bottom: 8px;">
+          <button mat-button routerLink="/user/load-quiz/{{c.cid}}" routerLinkActive="active-link" value="{{c.cid}}" >
+            <mat-icon>quiz</mat-icon>{{c.title}}
+          </button>
+        </div>
+      </mat-nav-list>
+    </mat-card>
+<!-- {{categories | json}} -->
